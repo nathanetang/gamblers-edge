@@ -1,0 +1,14 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# React / Node
+node_modules/
+build/
+
+# Mac
+.DS_Store
+
+# Environment files
+.env
